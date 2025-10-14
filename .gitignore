@@ -1,0 +1,21 @@
+cat <<EOF > .gitignore
+# Cowrie runtime
+var/
+*.log
+*.pid
+*.sqlite
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+.venv/
+.env/
+
+# Dev tools
+.tox/
+.idea/
+.vscode/
+EOF
